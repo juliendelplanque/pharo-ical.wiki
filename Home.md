@@ -39,3 +39,11 @@ events := iCal events.
 events sort: [ :x :y | x start < y start ].
 "Do something with events here"
 ~~~
+
+### Exporting an ICCalendar:
+You can export an ICCalendar object as a String using ICCalendarExporter class:
+~~~
+exporter := ICCalendarExporter calendar: iCal.
+exporter export.
+iCalAsString := exporter contents.
+~~~
