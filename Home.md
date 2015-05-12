@@ -10,7 +10,7 @@ iCal := ICCalendarHandParser parseCalendarFile: (FileLocator home / 'path' / 'to
 
 It's also possible to create an ICCalendar object from an iCal on a remote server:
 ~~~
-iCal := c := ICCalendarHandParser parseCalendarFileAtUrl: 'http://www.foo.com/bar.ics
+iCal := ICCalendarHandParser parseCalendarFileAtUrl: 'http://www.foo.com/bar.ics
 ~~~
 Others methods exists, check ICCalendarHandParser class side messages!
 
