@@ -8,6 +8,10 @@ The easiest way to get an ICCalendar object from an existing file is the followi
 iCal := ICCalendarHandParser parseCalendarFile: (FileLocator home / 'path' / 'to' / 'your' / 'calendar.ics').
 ~~~
 
+It's also possible to create an ICCalendar object from an iCal on a remote server:
+~~~
+iCal := c := ICCalendarHandParser parseCalendarFileAtUrl: 'http://www.foo.com/bar.ics
+~~~
 Others methods exists, check ICCalendarHandParser class side messages!
 
 ### Accessing elements of an ICCalendar
